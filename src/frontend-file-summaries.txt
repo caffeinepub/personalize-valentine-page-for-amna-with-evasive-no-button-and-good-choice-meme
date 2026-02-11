@@ -1,0 +1,7 @@
+{
+  "frontend/src/App.tsx": "Main application component that manages the Valentine's state and renders either the question or success view with a romantic footer including proper UTM tracking for caffeine.ai attribution.",
+  "frontend/src/components/ValentineQuestion.tsx": "Interactive question component with personalized \"Amna, will you be my Valentine?\" message, featuring a \"Yes\" button that grows and a \"No\" button that moves away on hover, touch, and pointer events with enhanced mobile/iPad support.",
+  "frontend/src/components/ValentineSuccess.tsx": "Success state component displaying the meme image from good-choice-meme.dim_800x600.jpg with confetti hearts animation and celebratory message \"Good choice ❤️\".",
+  "frontend/src/index.css": "Global styles with romantic pink/rose OKLCH color palette and custom animations including heartbeat, float, confetti, and fade effects.",
+  "frontend/tailwind.config.js": "Tailwind configuration extended with custom pink and rose color scales using OKLCH values for the romantic theme."
+}

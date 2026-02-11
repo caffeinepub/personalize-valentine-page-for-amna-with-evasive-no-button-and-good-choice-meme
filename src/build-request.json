@@ -1,0 +1,108 @@
+{
+  "kind": "build_request",
+  "title": "Personalize Valentine page for Amna with evasive No button and Good choice meme",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Update all user-facing text to address the girlfriend name as \"Amna\" (replace any existing name such as \"Malaika\") and ensure the page has a single purpose: asking Amna to be the user's Valentine.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "Create an interactive web page as a surprise for my girlfriend name amna .",
+          "have only one purpose: to ask amna to be my Valentine."
+        ]
+      },
+      "acceptanceCriteria": [
+        "The main question text reads: \"Amna, will you be my Valentine?\"",
+        "No UI text contains the name \"Malaika\" anywhere in the app",
+        "Only two options are presented to the user: Yes and No"
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "text": "Ensure the \"No\" option cannot be clicked by making the No button move away when the user attempts to interact with it (hover on desktop and touch-start on iPad/mobile).",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "When she hovers her cursor over No, it should move away so she cannot click it, forcing her to click only on Yes.",
+          "run it on my iPad using Chrome."
+        ]
+      },
+      "acceptanceCriteria": [
+        "On desktop, moving the cursor onto the No button causes it to reposition away before a click can occur",
+        "On iPad/mobile, touching the No button causes it to reposition away (touch interaction is supported)",
+        "The Yes button remains clickable and stationary enough to be easily tapped/clicked"
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "text": "When the user clicks \"Yes\", transition to a success screen that shows a meme image whose visible message is \"Good choice ❤️\" (the image itself should contain this message).",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "When she clicks Yes, show her a meme image telling her “Good choice ❤️”."
+        ]
+      },
+      "acceptanceCriteria": [
+        "Clicking the Yes button replaces the question view with a success view",
+        "The success view displays a meme image that includes the text \"Good choice ❤️\" as part of the image content",
+        "The success view is fully functional in iPad Chrome"
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "text": "Keep the overall styling romantic and simple with a pink-and-white color scheme across the page (background, buttons, typography) and ensure it remains fully interactive within the existing React app entrypoint (no separate static HTML page required).",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "The page should be simple, romantic-themed...",
+          "The page should be themed romantically with a pink and white color scheme and be fully interactive using HTML, CSS, and JavaScript"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Primary background and UI accents use a pink/white romantic palette consistently",
+        "All interactions (No button dodge, Yes click -> success) work without requiring any backend calls",
+        "The app loads as a single page via the existing React setup and works in Chrome on iPad"
+      ]
+    }
+  ],
+  "constraints": [
+    "Do not edit files under frontend/src/components/ui (read-only Shadcn components).",
+    "Do not edit immutable hook/entry files: frontend/src/hooks/useInternetIdentity.ts, frontend/src/hooks/useInternetIdentity.tsx, frontend/src/hooks/useActor.ts, frontend/src/main.tsx.",
+    "Backend must remain a single Motoko actor in backend/main.mo; no additional backend services/databases."
+  ],
+  "nonGoals": [
+    "Add Internet Identity authentication or any user accounts",
+    "Persist acceptance state on-chain or store data in the backend",
+    "Add additional pages, navigation, or features unrelated to the Valentine prompt"
+  ],
+  "imageRequirements": {
+    "required": [
+      "Romantic meme-style image with large readable text \"Good choice ❤️\" on the image, pink/white themed (good-choice-meme.dim_800x600.jpg)"
+    ],
+    "edits": []
+  },
+  "userProfileUpdate": {
+    "goalsToAdd": [],
+    "goalsToRemove": [],
+    "preferencesToAdd": [],
+    "preferencesToRemove": [],
+    "miscToAdd": [],
+    "miscToRemove": [],
+    "fieldsToSet": {},
+    "fieldsToDelete": []
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-update-all-user-facing-text-to-address-the-girlfriend-name-as-amna-replace-any-existing-name-such-as-malaika-and-ensure-the-page-has-a-single-purpose-asking-amna-to-be-the-user-s-valentine",
+      "featureTitle": "Update all user-facing text to address the girlfriend name as \"Amna\" (replace any existing name such as \"Malaika\") and ensure the page has a single purpose: asking Amna to be the user's Valentine.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/ValentineQuestion.tsx",
+        "frontend/src/components/ValentineSuccess.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-1"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-ensure-the-no-option-cannot-be-clicked-by-making-the-no-button-move-away-when-the-user-attempts-to-interact-with-it-hover-on-desktop-and-touch-start-on-ipad-mobile",
+      "featureTitle": "Ensure the \"No\" option cannot be clicked by making the No button move away when the user attempts to interact with it (hover on desktop and touch-start on iPad/mobile).",
+      "files": [
+        "frontend/src/components/ValentineQuestion.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-2"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-when-the-user-clicks-yes-transition-to-a-success-screen-that-shows-a-meme-image-whose-visible-message-is-good-choice-the-image-itself-should-contain-this-message",
+      "featureTitle": "When the user clicks \"Yes\", transition to a success screen that shows a meme image whose visible message is \"Good choice ❤️\" (the image itself should contain this message).",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/ValentineSuccess.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-3"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-keep-the-overall-styling-romantic-and-simple-with-a-pink-and-white-color-scheme-across-the-page-background-buttons-typography-and-ensure-it-remains-fully-interactive-within-the-existing-react-app-entrypoint-no-separate-static-html-page-required",
+      "featureTitle": "Keep the overall styling romantic and simple with a pink-and-white color scheme across the page (background, buttons, typography) and ensure it remains fully interactive within the existing React app entrypoint (no separate static HTML page required).",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/ValentineQuestion.tsx",
+        "frontend/src/components/ValentineSuccess.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-4"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

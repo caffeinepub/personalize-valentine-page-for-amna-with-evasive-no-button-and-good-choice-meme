@@ -1,0 +1,95 @@
+{
+  "kind": "coverage_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-11T21:23:38.586Z",
+  "sources": {
+    "buildRequest": true,
+    "implementationPlan": true
+  },
+  "requirements": {
+    "total": 4,
+    "implemented": 4,
+    "items": [
+      {
+        "id": "REQ-1",
+        "summary": "Update all user-facing text to address the girlfriend name as \"Amna\" (replace any existing name such as \"Malaika\") and ensure the page has a single purpose: asking Amna to be the user's Valentine.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/ValentineQuestion.tsx",
+          "frontend/src/components/ValentineSuccess.tsx",
+          "frontend/src/App.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/ValentineQuestion.tsx",
+          "frontend/src/components/ValentineSuccess.tsx",
+          "frontend/src/App.tsx"
+        ]
+      },
+      {
+        "id": "REQ-2",
+        "summary": "Ensure the \"No\" option cannot be clicked by making the No button move away when the user attempts to interact with it (hover on desktop and touch-start on iPad/mobile).",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/ValentineQuestion.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/ValentineQuestion.tsx"
+        ]
+      },
+      {
+        "id": "REQ-3",
+        "summary": "When the user clicks \"Yes\", transition to a success screen that shows a meme image whose visible message is \"Good choice ❤️\" (the image itself should contain this message).",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/public/assets/generated/good-choice-meme.dim_800x600.jpg",
+          "frontend/src/components/ValentineSuccess.tsx",
+          "frontend/src/App.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/public/assets/generated/good-choice-meme.dim_800x600.jpg",
+          "frontend/src/components/ValentineSuccess.tsx",
+          "frontend/src/App.tsx"
+        ]
+      },
+      {
+        "id": "REQ-4",
+        "summary": "Keep the overall styling romantic and simple with a pink-and-white color scheme across the page (background, buttons, typography) and ensure it remains fully interactive within the existing React app entrypoint (no separate static HTML page required).",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/App.tsx",
+          "frontend/src/index.css",
+          "frontend/src/components/ValentineQuestion.tsx",
+          "frontend/src/components/ValentineSuccess.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/App.tsx",
+          "frontend/src/components/ValentineQuestion.tsx",
+          "frontend/src/components/ValentineSuccess.tsx"
+        ]
+      }
+    ]
+  },
+  "changedFiles": [
+    "build-request.json",
+    "build-template/Dockerfile",
+    "build-template/LICENSE",
+    "build-template/README.md",
+    "build-template/deploy.sh",
+    "build-template/icp.yaml",
+    "build-template/src/backend/canister.yaml",
+    "build-template/src/frontend/canister.yaml",
+    "caffeine.lock.json",
+    "feature_evidence.json",
+    "frontend-file-summaries.txt",
+    "frontend-implementation-plan.json",
+    "frontend/public/assets/generated/good-choice-meme.dim_800x600.jpg",
+    "frontend/src/App.tsx",
+    "frontend/src/components/ValentineQuestion.tsx",
+    "frontend/src/components/ValentineSuccess.tsx",
+    "frontend/src/hooks/useInternetIdentity.ts",
+    "project_state.json",
+    "scratch/component-selection.json",
+    "spec.md",
+    "spec_vs_diff_report.json"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "backend/main.mo": "Minimal Motoko actor with no methods.",
+  "feature_evidence.json": "Structured report describing implemented Valentine-themed features and associated files, components, and test IDs.",
+  "frontend-file-summaries.txt": "Text file providing high-level descriptions of key frontend components, styling, and configuration.",
+  "frontend/index.css": "Tailwind base and utility imports plus OKLCH variable-driven themes for light and dark modes.",
+  "frontend/index.html": "HTML entrypoint loading the React app via main.tsx into the root div.",
+  "frontend/src/App.tsx": "Main React component toggling between the Valentine question and success screens with a themed footer.",
+  "frontend/src/components/ValentineQuestion.tsx": "Interactive Valentine prompt featuring escalating messages, growing Yes button, and evasive No button behavior.",
+  "frontend/src/components/ValentineSuccess.tsx": "Success screen with animated hearts, celebratory text, and a themed meme image.",
+  "frontend/src/hooks/useActor.ts": "Hook that creates and manages a backend actor tied to Internet Identity state with react-query.",
+  "frontend/src/hooks/useInternetIdentity.ts": "Context and hooks for managing Internet Identity authentication, loading, login, and logout behavior.",
+  "frontend/src/index.css": "Defines Tailwind base layers, theme CSS variables for light/dark modes, and custom animation utilities.",
+  "frontend/src/main.tsx": "Bootstraps the React app, wrapping it with React Query and InternetIdentity providers and loading global styles.",
+  "frontend/tailwind.config.js": "Configures Tailwind with custom colors, OKLCH variable-based theming, plugins, and extended design tokens.",
+  "project_state.json": "Stores project metadata, feature requirements, and state for a romantic Valentine-themed interactive webpage."
+}

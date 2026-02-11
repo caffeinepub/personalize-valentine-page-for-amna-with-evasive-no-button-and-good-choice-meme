@@ -1,0 +1,106 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Valentine prompt for Amna with evasive No button and Good choice meme",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "summary": "Update all user-facing text to address Amna and keep the UI focused on asking Amna to be the user's Valentine with only Yes/No options.",
+      "acceptanceCriteria": [
+        "The main question text reads: \"Amna, will you be my Valentine?\"",
+        "No UI text contains the name \"Malaika\" anywhere in the app",
+        "Only two options are presented to the user: Yes and No"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/ValentineQuestion.tsx",
+          "operation": "modify",
+          "description": "Replace all question/encouragement copy to consistently address \"Amna\" and ensure the primary H1 question is exactly \"Amna, will you be my Valentine?\"; remove/adjust any extra messaging that introduces other purposes. Keep only the two visible choices (Yes/No). Use the shadcn-ui Button component for the actions; verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/components/ValentineSuccess.tsx",
+          "operation": "modify",
+          "description": "Remove/replace any success-screen text containing \"Malaika\" and ensure any remaining text addresses Amna appropriately (or is neutral), while keeping the success view aligned with the single Valentine-purpose flow. Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Confirm the app continues to render only the Valentine question view and the success view (no additional pages/navigation), and that the overall copy and footer do not include \"Malaika\". Verify the component's usage instructions before implementing."
+        }
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "summary": "Make the No button evasive so it cannot be clicked on desktop hover and on iPad/mobile touch-start, while keeping Yes easy to click.",
+      "acceptanceCriteria": [
+        "On desktop, moving the cursor onto the No button causes it to reposition away before a click can occur",
+        "On iPad/mobile, touching the No button causes it to reposition away (touch interaction is supported)",
+        "The Yes button remains clickable and stationary enough to be easily tapped/clicked"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/ValentineQuestion.tsx",
+          "operation": "modify",
+          "description": "Harden the No-button dodge behavior: reposition on desktop hover (e.g., mouse enter/move) and on mobile touch-start/pointer-down, and defensively handle click attempts by immediately moving the button and preventing the click from registering. Keep Yes positioned consistently and easily tappable. Use the shadcn-ui Button component for both actions; verify the component's usage instructions before implementing."
+        }
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "summary": "On Yes click, transition to a success screen that displays a meme image whose visible message is \"Good choice ❤️\" as part of the image content.",
+      "acceptanceCriteria": [
+        "Clicking the Yes button replaces the question view with a success view",
+        "The success view displays a meme image that includes the text \"Good choice ❤️\" as part of the image content",
+        "The success view is fully functional in iPad Chrome"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/public/assets/generated/good-choice-meme.dim_800x600.jpg",
+          "operation": "create",
+          "description": "Add the required generated meme image asset with the visible in-image message \"Good choice ❤️\" at frontend/public/assets/generated/good-choice-meme.dim_800x600.jpg."
+        },
+        {
+          "path": "frontend/src/components/ValentineSuccess.tsx",
+          "operation": "modify",
+          "description": "Update the success view to render the required meme image from frontend/public/assets/generated/good-choice-meme.dim_800x600.jpg, and ensure the UI transition remains a simple in-app state change compatible with iPad Chrome. Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Ensure clicking Yes in the question view triggers the existing in-app transition to the success view (no routing/backend calls), and that the success view is the only post-acceptance screen. Verify the component's usage instructions before implementing."
+        }
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "summary": "Maintain a romantic, simple pink-and-white theme and keep everything working inside the existing React SPA entrypoint with no backend calls.",
+      "acceptanceCriteria": [
+        "Primary background and UI accents use a pink/white romantic palette consistently",
+        "All interactions (No button dodge, Yes click -> success) work without requiring any backend calls",
+        "The app loads as a single page via the existing React setup and works in Chrome on iPad"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Review and refine the top-level layout styling to keep a consistent romantic pink/white palette across background and typography, ensuring the SPA behavior remains unchanged and no backend calls are introduced. Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Adjust global theme variables/utility styles only as needed to reinforce a consistent pink/white romantic look (background, accents, typography) without affecting entrypoint/hook constraints."
+        },
+        {
+          "path": "frontend/src/components/ValentineQuestion.tsx",
+          "operation": "modify",
+          "description": "Align button and text styling with the pink/white romantic theme and ensure touch interactions remain smooth on iPad Chrome. Use the shadcn-ui Button component for consistent styling; verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/components/ValentineSuccess.tsx",
+          "operation": "modify",
+          "description": "Ensure success-screen styling remains romantic and simple (pink/white accents) and that the meme image displays responsively and interactively on iPad Chrome. Verify the component's usage instructions before implementing."
+        }
+      ]
+    }
+  ]
+}
